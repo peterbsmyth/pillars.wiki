@@ -2,7 +2,7 @@
 
 ### GET log/:date
 
-Returns all log entries for given date.
+_Returns all log entries for given date._
 
 **Example Usage**
 ```
@@ -43,7 +43,7 @@ Returns all log entries for given date.
 
 ### GET summary/:startDate/:endDate
 
-Returns all summary entries for given date range.
+_Returns all summary entries for given date range._
 
 **Example Usage**
 ```
