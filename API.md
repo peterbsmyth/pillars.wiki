@@ -1,14 +1,14 @@
 # API
 
-## GET log/:date
+### GET log/:date
 
 Returns all log entries for given date.
 
-****Example Usage
+**Example Usage**
 ```
   GET log/2015-06-04
 ```
-
+**Response**
 ```
 [
   {
@@ -45,12 +45,12 @@ Returns all log entries for given date.
 
 Returns all summary entries for given date range.
 
-Example Usage
+**Example Usage**
 ```
 GET summary/2015-05-09/2015-06-03
 ```
-
-'''
+**Response**
+```
 [
   {
     id: "110",
@@ -95,4 +95,4 @@ GET summary/2015-05-09/2015-06-03
     entry_utc_timestamp: "2015-06-03 21:54:24"
   }
 ]
-'''
+```
