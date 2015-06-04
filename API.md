@@ -96,3 +96,55 @@ GET summary/2015-05-09/2015-06-03
   }
 ]
 ```
+
+### PUT log/:id
+
+_Updates log entry given id._
+
+**Example Usage**
+```
+...
+```
+**Response**
+```
+...
+```
+
+### PUT summary/:id
+
+_Updates summary entry given id._
+
+**Example Usage**
+```
+...
+```
+**Response**
+```
+...
+```
+
+### POST log/
+
+_Adds log entry._
+
+**Example Usage**
+```
+...
+```
+**Response**
+```
+...
+```
+
+### POST summary/
+
+_Adds summary entry._
+
+**Example Usage**
+```
+...
+```
+**Response**
+```
+...
+```
