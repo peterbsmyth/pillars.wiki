@@ -1,10 +1,10 @@
-API
+# API
 
-### GET log/:date
+## GET log/:date
 
 Returns all log entries for given date.
 
-## Example Usage
+### Example Usage
 ```
   GET log/2015-06-04
 ```
