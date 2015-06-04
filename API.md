@@ -148,3 +148,29 @@ _Adds summary entry._
 ```
 ...
 ```
+
+### DELETE log/:id
+
+_Deletes log entry given id._
+
+**Example Usage**
+```
+...
+```
+**Response**
+```
+...
+```
+
+### DELETE summary/:id
+
+_Deletes summary entry given id._
+
+**Example Usage**
+```
+...
+```
+**Response**
+```
+...
+```
